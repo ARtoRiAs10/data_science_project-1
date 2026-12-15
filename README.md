@@ -12,6 +12,9 @@ PYTHONPATH=src python -m pytest -q
 ```
 
 ## The 15 projects
+
+Each project has **three faces**: the tested module (`src/ds_projects/projects.py`), an **executed Jupyter notebook** ([`notebooks/01-eda.ipynb` … `15-evaluation.ipynb`](notebooks/README.md)), and a Streamlit dashboard view.
+
 | # | Project | Level | Headline skill |
 |---|---|---|---|
 | 01 | EDA & descriptive statistics | beginner | shape/detect, describe() |
