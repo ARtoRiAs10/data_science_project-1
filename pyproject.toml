@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-science-projects"
+version = "1.0.0"
+description = "15 beginner-to-professional data science projects (seeded synthetic data) with a Streamlit dashboard"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.0", "scikit-learn>=1.4", "scipy>=1.11", "streamlit>=1.40"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+[tool.pytest.ini_options]
+testpaths = ["tests"]
